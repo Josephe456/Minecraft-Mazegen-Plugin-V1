@@ -1,0 +1,9 @@
+com\jenglish\mazegenplugin_v1\Main.class
+com\jenglish\mazegenplugin_v1\StructureCommand.class
+com\jenglish\mazegenplugin_v1\PotentialRoom.class
+com\jenglish\mazegenplugin_v1\Tests.class
+com\jenglish\mazegenplugin_v1\MazeLevels.class
+com\jenglish\mazegenplugin_v1\PrimsAlgorithm.class
+com\jenglish\mazegenplugin_v1\Room.class
+com\jenglish\mazegenplugin_v1\StructureGenerate.class
+com\jenglish\mazegenplugin_v1\JoinListener.class

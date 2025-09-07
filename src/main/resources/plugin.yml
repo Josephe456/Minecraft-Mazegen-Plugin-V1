@@ -1,0 +1,12 @@
+name: MazeGenPlugin_V1
+version: '${project.version}'
+main: com.jenglish.mazegenplugin_v1.Main
+api-version: '1.21'
+
+commands:
+  placestructure:
+    description: Places a structure at the specified location
+    usage: /<command>
+  generatemaze:
+    description: Generates a maze at the specified location
+    usage: /<command>
